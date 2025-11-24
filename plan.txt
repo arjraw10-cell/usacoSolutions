@@ -1,0 +1,17 @@
+4 4
+3 2
+2 4
+2 3
+1 2
+
+3 2 -1 1
+
+1 2 4 3
+
+If there is one that can't fit, then see which one is taking the spot of favorite. See if it can be swapped using the same function. If yes, then great.
+If no, then check the same for the second choice.
+
+Try this solution method instead: Input the cows, and keep track of which cows is using which game. Iterate through all the cows using this logic: If a cow has an open slot to put a game in, then assign it that game. If it can't be assigned either its first or second choice, then do this. Check which cow has the game of its first choice. See if that cow's other choice can is open. If it is, then assign it that choice of game, and swap the position of cows in the array. If not, then see if that cow's other choice is open, and see if it can be swapped with. Keep track of all the cows that have been considered in the recursion. You will know that it doesn't work if the next cow is already been used in the recursion. Once the recursion has finished, then go to the next cow. Keep track of cows that can't get their game. Finally, print out the results.
+Actually, new Idea: Input all the cows, and iterate through all of them using this logic: If cows has a game it can be assigned, assign it that game, and keep track of which cows are using which game. If a cow can't be assigned a game, try this to make an open slot for it: Check which cow owns the current cow's first choice game. See if that cow's second choice option is open. If it is open, assign the current cow it's first choice, move the other cow to its second choice, and swap the positions of the cows in the list of cows. If this doesn't work, do the same for the current cow's second option. If neither of these work, increase the amount of unhappy cows. Finally, print all the results out.
+
+Plan #3: Keep an array of all the cows that want which
